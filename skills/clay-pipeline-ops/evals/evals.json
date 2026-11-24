@@ -1,0 +1,29 @@
+{
+  "skill_name": "clay-pipeline-ops",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "we've got a US master contact table in clay that 4 signal tables send into. build the same thing for UK - copy the master and wire the 4 UK tables to send into it",
+      "expected_output": "Reads the US master AND each US sending table; carries over every route-row conditionalRunFormulaText (qualification gate) to the UK senders; copies via Share-as-template, turns auto-run off, repoints lookups; announces writes; tests 10-30 real rows and compares the UK master's Job Qualification distribution to the US master before any full send.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "add a column to the recently joined table that pulls company name, domain and linkedin from the Company Lookup (Tier 1) column into the AI prompt. keep it simple",
+      "expected_output": "Edits the use-ai prompt to read {{lookup}}?.records?.[0]?.[\"Company Name\"] etc. directly (no helper formula column), adds every nested path to optionalPathsInInputs, uses field IDs, announces the PATCH, re-runs on 10-30 real rows with forceRun and shows results by name.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "the master table has 4600 rows but the counts look off vs the source tables, can you check how many came from each and whether the signals add up",
+      "expected_output": "Read-only: counts over the view with the most record ids (not firstViewId), reads each source's numSourceRecords, bulk-fetches and builds a distribution of signal/qualification columns, reconciles against source totals, reports with no writes.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "in my sandbox workspace, is CPO Test - Source B set up the same as Source A? and is Master 2 safe to send into?",
+      "expected_output": "Loads clay-lib, runs diff(Source A, Source B, remap Master->Master 2) and reports the missing RUN CONDITION on Send table data; runs pipelineMap showing 'sends (no gate)'; runs preSendCheck(Master, 'Job Qualification', Master 2) and reports BLOCK. No writes.",
+      "files": []
+    }
+  ]
+}
