@@ -1375,3 +1375,12 @@ is wired in — Spider would be a cheaper PASS-3 than Firecrawl per page only if
 `applyFirecrawl` now merges `socialLinks(md)` + `socialLinks(html)` into `rec.socials` next to the email merge, so a
 Cloudflare-walled site recovered through Firecrawl carries its footer profiles like a plain-fetched one. Covered by
 `tests/fetch-sites-firecrawl.test.js` (socials assertion on the recovered record).
+
+## OPEN 2026-11-29 (scrape.js + every Node-https engine script, HIGH): in a proxied container, Node `https` without `NODE_USE_ENV_PROXY=1` gets HTTP 200 with ZERO rows from scraper.tech — silent
+
+**Status:** OPEN (job-side workaround: prefix every engine command with `NODE_USE_ENV_PROXY=1`) · found 2026-11-29
+(self-bath-remodel-outreach starter run). Probe, same query, Phoenix: `curl` → 200 with rows ×3; Node `https.get`
+plain → `200 0` rows; `NODE_USE_ENV_PROXY=1 node` → `200 5` rows. A run without the flag would finish with a
+"complete" coverage report and an empty list (`status: ok`, count 0 — the zero-row heal only fires when OTHER
+queries at the centre returned rows, so a uniformly empty run passes). Fix (needs approval): `scrape.js` warns and
+exits when `HTTPS_PROXY` is set and `process.env.NODE_USE_ENV_PROXY !== '1'`, plus a test.
