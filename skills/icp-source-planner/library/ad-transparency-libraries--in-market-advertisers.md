@@ -29,8 +29,16 @@ advertises. Firmographic sourcing gives you *who could buy*; the ad library conf
 - **Proven result:** 158 firmographically-qualified ABM companies → **121 confirmed running live ads** via
   `accountOwner` verify (30 no, 7 name-mismatch). Scripts were /tmp parse.js + verify.js (background).
 
-## Meta Ad Library — TO-VERIFY (highest-value: has an official free API)
-- Web UI: `facebook.com/ads/library`. Official **Ad Library API** at `facebook.com/ads/library/api`.
+## Meta Ad Library — web UI method VALIDATED 2026-11-29 (`web-scrape-triage/scripts/meta-adlib-verify.js`), throttled
+- API 500s without a token; plain curl of the UI gets a JS challenge (403); **headless Chromium clears it**.
+- Keyword search matches AD TEXT, not the advertiser — cannot verify a business by name. The search box typeahead lists
+  ADVERTISERS: type the name, skip the quoted first option, click the best match → `view_all_page_id=<id>` → reload that URL
+  and read "~N results" / "No ads match". Facebook page profiles are login-walled from a datacentre egress.
+- **Rate limit:** throttling arrives as "Rate limit exceeded" inside the GraphQL reply and the page renders "No ads match" —
+  a false zero. The script watches GraphQL replies and confirms zeros with a second load. From this container, after ~20
+  probes, a single check did not complete in 10 min of backoffs. Run from a residential IP or as a slow overnight label only.
+- Free pre-filter that needs no Meta at all: `ad-pixel-detect.js` (Meta Pixel / Google Ads tag on the rendered site).
+- **Official API — still TO-VERIFY:** web UI `facebook.com/ads/library`; official **Ad Library API** at `facebook.com/ads/library/api`.
 - **Unverified mechanics:** exact token/access requirements; whether *general commercial* ads are API-queryable
   without political-ad ID verification (historically the API skewed to political/issue/housing-employment-credit;
   EU DSA widened coverage). Confirm before relying on it. Meta ID/verification may gate the API.

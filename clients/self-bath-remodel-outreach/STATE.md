@@ -3,7 +3,7 @@
 **Owner:** operator's own job-seeking outreach (not a Silver GTM client) · **Vertical:** US residential bathroom
 remodelers · **Offer:** speed-to-lead calling of ad quote requests (`ICP.md`) · **Opened:** 2026-11-29
 
-## Current run — `2026-11-29_us-bath-remodel-starter/` (IN PROGRESS)
+## Current run — `2026-11-29_us-bath-remodel-starter/` (FILTERS DONE — owner-finding not started)
 Starting set, 5 metros (Houston, Tampa Bay, Phoenix, Atlanta, Charlotte), 26 anchors x 6 queries = 156 tiles.
 Operator decisions 2026-11-29: Maps as the list (google-maps-scrape), **no review floor**, ad check is a filter,
 **ad-pixel check is the PRIMARY ad filter** (Meta Ad Library rate-limits this egress; it runs only on the
@@ -18,11 +18,15 @@ Funnel so far:
 | + keyword rows recovered by name (bath/shower/remodel/renovat/kitchen), in footprint | +340 → 4,637 |
 | dedupe (first run for this client, ref files 0 = valid) | 4,637 |
 | collapse domains → distinct websites / no-website track | 3,171 / 1,202 |
-| ad-pixel check (Meta Pixel or Google Ads tag) | running |
-| site-text classify (`classify-prompt.md`) on pixel-positive | pending |
-| Meta Ad Library live-ads label on survivors | pending |
+| ad-pixel check (Meta Pixel or Google Ads tag) — 2,995 loaded, 176 failed | 871 (Meta 422 · Google Ads 754) |
+| site-text classify → bath_remodeler | 525 (trade/supplier 141 · no_bath 86 · unclear 41 · refinish 37 · not_icp 22 · national 15 · commercial 4) |
+| **+ free-quote CTA = PASS ALL** (`leads_pass_all.csv`) | **409** (Houston 94 · Tampa 95 · Atlanta 93 · Phoenix 81 · Charlotte 46) |
+| Meta Ad Library live-ads label | BLOCKED — egress throttled (1 check > 10 min); run from a residential IP later |
 
-Not started: owner-finding (`owner-prompt.md` ready), emails, verification — no credits without an explicit go.
+Of the 409: Google Ads tag 344, Meta Pixel 203, financing 128, franchise dealers 8, +40 sibling Maps locations sharing a
+domain. 98 have no address on Maps (service-area) — metro assigned from lat/long.
+
+Next: owner-finding on the 409 (STEP 6) when the operator says go. Not started: owner-finding (`owner-prompt.md` ready), emails, verification — no credits without an explicit go.
 No-website track (1,202) parked: cannot carry a pixel; revisit if Meta Ad Library access recovers.
 
 ## Gotchas found on this run
