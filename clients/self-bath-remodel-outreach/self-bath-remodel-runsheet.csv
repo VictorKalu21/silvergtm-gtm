@@ -1,0 +1,157 @@
+cell_id,icp_type,query,lat,lng,zoom,priority
+TX-houston-bathroom-remodeler,bath,Bathroom remodeler,29.7604,-95.3698,13,P1
+TX-houston-kitchen-remodeler,bath,Kitchen remodeler,29.7604,-95.3698,13,P2
+TX-houston-remodeler,bath,Remodeler,29.7604,-95.3698,13,P2
+TX-houston-bathroom-remodeling-company,kw:bath,bathroom remodeling company,29.7604,-95.3698,13,P3
+TX-houston-walk-in-shower-installation,kw:bath,walk-in shower installation,29.7604,-95.3698,13,P3
+TX-houston-tub-to-shower-conversion,kw:bath,tub to shower conversion,29.7604,-95.3698,13,P3
+TX-katy-bathroom-remodeler,bath,Bathroom remodeler,29.7858,-95.8245,13,P1
+TX-katy-kitchen-remodeler,bath,Kitchen remodeler,29.7858,-95.8245,13,P2
+TX-katy-remodeler,bath,Remodeler,29.7858,-95.8245,13,P2
+TX-katy-bathroom-remodeling-company,kw:bath,bathroom remodeling company,29.7858,-95.8245,13,P3
+TX-katy-walk-in-shower-installation,kw:bath,walk-in shower installation,29.7858,-95.8245,13,P3
+TX-katy-tub-to-shower-conversion,kw:bath,tub to shower conversion,29.7858,-95.8245,13,P3
+TX-the-woodlands-bathroom-remodeler,bath,Bathroom remodeler,30.1658,-95.4613,13,P1
+TX-the-woodlands-kitchen-remodeler,bath,Kitchen remodeler,30.1658,-95.4613,13,P2
+TX-the-woodlands-remodeler,bath,Remodeler,30.1658,-95.4613,13,P2
+TX-the-woodlands-bathroom-remodeling-company,kw:bath,bathroom remodeling company,30.1658,-95.4613,13,P3
+TX-the-woodlands-walk-in-shower-installation,kw:bath,walk-in shower installation,30.1658,-95.4613,13,P3
+TX-the-woodlands-tub-to-shower-conversion,kw:bath,tub to shower conversion,30.1658,-95.4613,13,P3
+TX-sugar-land-bathroom-remodeler,bath,Bathroom remodeler,29.6197,-95.6349,13,P1
+TX-sugar-land-kitchen-remodeler,bath,Kitchen remodeler,29.6197,-95.6349,13,P2
+TX-sugar-land-remodeler,bath,Remodeler,29.6197,-95.6349,13,P2
+TX-sugar-land-bathroom-remodeling-company,kw:bath,bathroom remodeling company,29.6197,-95.6349,13,P3
+TX-sugar-land-walk-in-shower-installation,kw:bath,walk-in shower installation,29.6197,-95.6349,13,P3
+TX-sugar-land-tub-to-shower-conversion,kw:bath,tub to shower conversion,29.6197,-95.6349,13,P3
+TX-pearland-bathroom-remodeler,bath,Bathroom remodeler,29.5636,-95.286,13,P1
+TX-pearland-kitchen-remodeler,bath,Kitchen remodeler,29.5636,-95.286,13,P2
+TX-pearland-remodeler,bath,Remodeler,29.5636,-95.286,13,P2
+TX-pearland-bathroom-remodeling-company,kw:bath,bathroom remodeling company,29.5636,-95.286,13,P3
+TX-pearland-walk-in-shower-installation,kw:bath,walk-in shower installation,29.5636,-95.286,13,P3
+TX-pearland-tub-to-shower-conversion,kw:bath,tub to shower conversion,29.5636,-95.286,13,P3
+FL-tampa-bathroom-remodeler,bath,Bathroom remodeler,27.9506,-82.4572,13,P1
+FL-tampa-kitchen-remodeler,bath,Kitchen remodeler,27.9506,-82.4572,13,P2
+FL-tampa-remodeler,bath,Remodeler,27.9506,-82.4572,13,P2
+FL-tampa-bathroom-remodeling-company,kw:bath,bathroom remodeling company,27.9506,-82.4572,13,P3
+FL-tampa-walk-in-shower-installation,kw:bath,walk-in shower installation,27.9506,-82.4572,13,P3
+FL-tampa-tub-to-shower-conversion,kw:bath,tub to shower conversion,27.9506,-82.4572,13,P3
+FL-st-petersburg-bathroom-remodeler,bath,Bathroom remodeler,27.7676,-82.6403,13,P1
+FL-st-petersburg-kitchen-remodeler,bath,Kitchen remodeler,27.7676,-82.6403,13,P2
+FL-st-petersburg-remodeler,bath,Remodeler,27.7676,-82.6403,13,P2
+FL-st-petersburg-bathroom-remodeling-company,kw:bath,bathroom remodeling company,27.7676,-82.6403,13,P3
+FL-st-petersburg-walk-in-shower-installation,kw:bath,walk-in shower installation,27.7676,-82.6403,13,P3
+FL-st-petersburg-tub-to-shower-conversion,kw:bath,tub to shower conversion,27.7676,-82.6403,13,P3
+FL-clearwater-bathroom-remodeler,bath,Bathroom remodeler,27.9659,-82.8001,13,P1
+FL-clearwater-kitchen-remodeler,bath,Kitchen remodeler,27.9659,-82.8001,13,P2
+FL-clearwater-remodeler,bath,Remodeler,27.9659,-82.8001,13,P2
+FL-clearwater-bathroom-remodeling-company,kw:bath,bathroom remodeling company,27.9659,-82.8001,13,P3
+FL-clearwater-walk-in-shower-installation,kw:bath,walk-in shower installation,27.9659,-82.8001,13,P3
+FL-clearwater-tub-to-shower-conversion,kw:bath,tub to shower conversion,27.9659,-82.8001,13,P3
+FL-brandon-bathroom-remodeler,bath,Bathroom remodeler,27.9378,-82.2859,13,P1
+FL-brandon-kitchen-remodeler,bath,Kitchen remodeler,27.9378,-82.2859,13,P2
+FL-brandon-remodeler,bath,Remodeler,27.9378,-82.2859,13,P2
+FL-brandon-bathroom-remodeling-company,kw:bath,bathroom remodeling company,27.9378,-82.2859,13,P3
+FL-brandon-walk-in-shower-installation,kw:bath,walk-in shower installation,27.9378,-82.2859,13,P3
+FL-brandon-tub-to-shower-conversion,kw:bath,tub to shower conversion,27.9378,-82.2859,13,P3
+FL-wesley-chapel-bathroom-remodeler,bath,Bathroom remodeler,28.2397,-82.3279,13,P1
+FL-wesley-chapel-kitchen-remodeler,bath,Kitchen remodeler,28.2397,-82.3279,13,P2
+FL-wesley-chapel-remodeler,bath,Remodeler,28.2397,-82.3279,13,P2
+FL-wesley-chapel-bathroom-remodeling-company,kw:bath,bathroom remodeling company,28.2397,-82.3279,13,P3
+FL-wesley-chapel-walk-in-shower-installation,kw:bath,walk-in shower installation,28.2397,-82.3279,13,P3
+FL-wesley-chapel-tub-to-shower-conversion,kw:bath,tub to shower conversion,28.2397,-82.3279,13,P3
+AZ-phoenix-bathroom-remodeler,bath,Bathroom remodeler,33.4484,-112.074,13,P1
+AZ-phoenix-kitchen-remodeler,bath,Kitchen remodeler,33.4484,-112.074,13,P2
+AZ-phoenix-remodeler,bath,Remodeler,33.4484,-112.074,13,P2
+AZ-phoenix-bathroom-remodeling-company,kw:bath,bathroom remodeling company,33.4484,-112.074,13,P3
+AZ-phoenix-walk-in-shower-installation,kw:bath,walk-in shower installation,33.4484,-112.074,13,P3
+AZ-phoenix-tub-to-shower-conversion,kw:bath,tub to shower conversion,33.4484,-112.074,13,P3
+AZ-scottsdale-bathroom-remodeler,bath,Bathroom remodeler,33.4942,-111.9261,13,P1
+AZ-scottsdale-kitchen-remodeler,bath,Kitchen remodeler,33.4942,-111.9261,13,P2
+AZ-scottsdale-remodeler,bath,Remodeler,33.4942,-111.9261,13,P2
+AZ-scottsdale-bathroom-remodeling-company,kw:bath,bathroom remodeling company,33.4942,-111.9261,13,P3
+AZ-scottsdale-walk-in-shower-installation,kw:bath,walk-in shower installation,33.4942,-111.9261,13,P3
+AZ-scottsdale-tub-to-shower-conversion,kw:bath,tub to shower conversion,33.4942,-111.9261,13,P3
+AZ-mesa-bathroom-remodeler,bath,Bathroom remodeler,33.4152,-111.8315,13,P1
+AZ-mesa-kitchen-remodeler,bath,Kitchen remodeler,33.4152,-111.8315,13,P2
+AZ-mesa-remodeler,bath,Remodeler,33.4152,-111.8315,13,P2
+AZ-mesa-bathroom-remodeling-company,kw:bath,bathroom remodeling company,33.4152,-111.8315,13,P3
+AZ-mesa-walk-in-shower-installation,kw:bath,walk-in shower installation,33.4152,-111.8315,13,P3
+AZ-mesa-tub-to-shower-conversion,kw:bath,tub to shower conversion,33.4152,-111.8315,13,P3
+AZ-chandler-bathroom-remodeler,bath,Bathroom remodeler,33.3062,-111.8413,13,P1
+AZ-chandler-kitchen-remodeler,bath,Kitchen remodeler,33.3062,-111.8413,13,P2
+AZ-chandler-remodeler,bath,Remodeler,33.3062,-111.8413,13,P2
+AZ-chandler-bathroom-remodeling-company,kw:bath,bathroom remodeling company,33.3062,-111.8413,13,P3
+AZ-chandler-walk-in-shower-installation,kw:bath,walk-in shower installation,33.3062,-111.8413,13,P3
+AZ-chandler-tub-to-shower-conversion,kw:bath,tub to shower conversion,33.3062,-111.8413,13,P3
+AZ-glendale-bathroom-remodeler,bath,Bathroom remodeler,33.5387,-112.186,13,P1
+AZ-glendale-kitchen-remodeler,bath,Kitchen remodeler,33.5387,-112.186,13,P2
+AZ-glendale-remodeler,bath,Remodeler,33.5387,-112.186,13,P2
+AZ-glendale-bathroom-remodeling-company,kw:bath,bathroom remodeling company,33.5387,-112.186,13,P3
+AZ-glendale-walk-in-shower-installation,kw:bath,walk-in shower installation,33.5387,-112.186,13,P3
+AZ-glendale-tub-to-shower-conversion,kw:bath,tub to shower conversion,33.5387,-112.186,13,P3
+AZ-peoria-bathroom-remodeler,bath,Bathroom remodeler,33.6292,-112.3679,13,P1
+AZ-peoria-kitchen-remodeler,bath,Kitchen remodeler,33.6292,-112.3679,13,P2
+AZ-peoria-remodeler,bath,Remodeler,33.6292,-112.3679,13,P2
+AZ-peoria-bathroom-remodeling-company,kw:bath,bathroom remodeling company,33.6292,-112.3679,13,P3
+AZ-peoria-walk-in-shower-installation,kw:bath,walk-in shower installation,33.6292,-112.3679,13,P3
+AZ-peoria-tub-to-shower-conversion,kw:bath,tub to shower conversion,33.6292,-112.3679,13,P3
+GA-atlanta-bathroom-remodeler,bath,Bathroom remodeler,33.749,-84.388,13,P1
+GA-atlanta-kitchen-remodeler,bath,Kitchen remodeler,33.749,-84.388,13,P2
+GA-atlanta-remodeler,bath,Remodeler,33.749,-84.388,13,P2
+GA-atlanta-bathroom-remodeling-company,kw:bath,bathroom remodeling company,33.749,-84.388,13,P3
+GA-atlanta-walk-in-shower-installation,kw:bath,walk-in shower installation,33.749,-84.388,13,P3
+GA-atlanta-tub-to-shower-conversion,kw:bath,tub to shower conversion,33.749,-84.388,13,P3
+GA-marietta-bathroom-remodeler,bath,Bathroom remodeler,33.9526,-84.5499,13,P1
+GA-marietta-kitchen-remodeler,bath,Kitchen remodeler,33.9526,-84.5499,13,P2
+GA-marietta-remodeler,bath,Remodeler,33.9526,-84.5499,13,P2
+GA-marietta-bathroom-remodeling-company,kw:bath,bathroom remodeling company,33.9526,-84.5499,13,P3
+GA-marietta-walk-in-shower-installation,kw:bath,walk-in shower installation,33.9526,-84.5499,13,P3
+GA-marietta-tub-to-shower-conversion,kw:bath,tub to shower conversion,33.9526,-84.5499,13,P3
+GA-alpharetta-bathroom-remodeler,bath,Bathroom remodeler,34.0754,-84.2941,13,P1
+GA-alpharetta-kitchen-remodeler,bath,Kitchen remodeler,34.0754,-84.2941,13,P2
+GA-alpharetta-remodeler,bath,Remodeler,34.0754,-84.2941,13,P2
+GA-alpharetta-bathroom-remodeling-company,kw:bath,bathroom remodeling company,34.0754,-84.2941,13,P3
+GA-alpharetta-walk-in-shower-installation,kw:bath,walk-in shower installation,34.0754,-84.2941,13,P3
+GA-alpharetta-tub-to-shower-conversion,kw:bath,tub to shower conversion,34.0754,-84.2941,13,P3
+GA-lawrenceville-bathroom-remodeler,bath,Bathroom remodeler,33.9562,-83.988,13,P1
+GA-lawrenceville-kitchen-remodeler,bath,Kitchen remodeler,33.9562,-83.988,13,P2
+GA-lawrenceville-remodeler,bath,Remodeler,33.9562,-83.988,13,P2
+GA-lawrenceville-bathroom-remodeling-company,kw:bath,bathroom remodeling company,33.9562,-83.988,13,P3
+GA-lawrenceville-walk-in-shower-installation,kw:bath,walk-in shower installation,33.9562,-83.988,13,P3
+GA-lawrenceville-tub-to-shower-conversion,kw:bath,tub to shower conversion,33.9562,-83.988,13,P3
+GA-peachtree-city-bathroom-remodeler,bath,Bathroom remodeler,33.3968,-84.5958,13,P1
+GA-peachtree-city-kitchen-remodeler,bath,Kitchen remodeler,33.3968,-84.5958,13,P2
+GA-peachtree-city-remodeler,bath,Remodeler,33.3968,-84.5958,13,P2
+GA-peachtree-city-bathroom-remodeling-company,kw:bath,bathroom remodeling company,33.3968,-84.5958,13,P3
+GA-peachtree-city-walk-in-shower-installation,kw:bath,walk-in shower installation,33.3968,-84.5958,13,P3
+GA-peachtree-city-tub-to-shower-conversion,kw:bath,tub to shower conversion,33.3968,-84.5958,13,P3
+NC-charlotte-bathroom-remodeler,bath,Bathroom remodeler,35.2271,-80.8431,13,P1
+NC-charlotte-kitchen-remodeler,bath,Kitchen remodeler,35.2271,-80.8431,13,P2
+NC-charlotte-remodeler,bath,Remodeler,35.2271,-80.8431,13,P2
+NC-charlotte-bathroom-remodeling-company,kw:bath,bathroom remodeling company,35.2271,-80.8431,13,P3
+NC-charlotte-walk-in-shower-installation,kw:bath,walk-in shower installation,35.2271,-80.8431,13,P3
+NC-charlotte-tub-to-shower-conversion,kw:bath,tub to shower conversion,35.2271,-80.8431,13,P3
+NC-huntersville-bathroom-remodeler,bath,Bathroom remodeler,35.4107,-80.8429,13,P1
+NC-huntersville-kitchen-remodeler,bath,Kitchen remodeler,35.4107,-80.8429,13,P2
+NC-huntersville-remodeler,bath,Remodeler,35.4107,-80.8429,13,P2
+NC-huntersville-bathroom-remodeling-company,kw:bath,bathroom remodeling company,35.4107,-80.8429,13,P3
+NC-huntersville-walk-in-shower-installation,kw:bath,walk-in shower installation,35.4107,-80.8429,13,P3
+NC-huntersville-tub-to-shower-conversion,kw:bath,tub to shower conversion,35.4107,-80.8429,13,P3
+NC-matthews-bathroom-remodeler,bath,Bathroom remodeler,35.1168,-80.7237,13,P1
+NC-matthews-kitchen-remodeler,bath,Kitchen remodeler,35.1168,-80.7237,13,P2
+NC-matthews-remodeler,bath,Remodeler,35.1168,-80.7237,13,P2
+NC-matthews-bathroom-remodeling-company,kw:bath,bathroom remodeling company,35.1168,-80.7237,13,P3
+NC-matthews-walk-in-shower-installation,kw:bath,walk-in shower installation,35.1168,-80.7237,13,P3
+NC-matthews-tub-to-shower-conversion,kw:bath,tub to shower conversion,35.1168,-80.7237,13,P3
+NC-gastonia-bathroom-remodeler,bath,Bathroom remodeler,35.2621,-81.1873,13,P1
+NC-gastonia-kitchen-remodeler,bath,Kitchen remodeler,35.2621,-81.1873,13,P2
+NC-gastonia-remodeler,bath,Remodeler,35.2621,-81.1873,13,P2
+NC-gastonia-bathroom-remodeling-company,kw:bath,bathroom remodeling company,35.2621,-81.1873,13,P3
+NC-gastonia-walk-in-shower-installation,kw:bath,walk-in shower installation,35.2621,-81.1873,13,P3
+NC-gastonia-tub-to-shower-conversion,kw:bath,tub to shower conversion,35.2621,-81.1873,13,P3
+NC-concord-bathroom-remodeler,bath,Bathroom remodeler,35.4088,-80.5795,13,P1
+NC-concord-kitchen-remodeler,bath,Kitchen remodeler,35.4088,-80.5795,13,P2
+NC-concord-remodeler,bath,Remodeler,35.4088,-80.5795,13,P2
+NC-concord-bathroom-remodeling-company,kw:bath,bathroom remodeling company,35.4088,-80.5795,13,P3
+NC-concord-walk-in-shower-installation,kw:bath,walk-in shower installation,35.4088,-80.5795,13,P3
+NC-concord-tub-to-shower-conversion,kw:bath,tub to shower conversion,35.4088,-80.5795,13,P3
