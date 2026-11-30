@@ -1384,3 +1384,14 @@ plain → `200 0` rows; `NODE_USE_ENV_PROXY=1 node` → `200 5` rows. A run with
 "complete" coverage report and an empty list (`status: ok`, count 0 — the zero-row heal only fires when OTHER
 queries at the centre returned rows, so a uniformly empty run passes). Fix (needs approval): `scrape.js` warns and
 exits when `HTTPS_PROXY` is set and `process.env.NODE_USE_ENV_PROXY !== '1'`, plus a test.
+
+## 2026-11-30 — OPEN MEDIUM — email-rank drops a business's own sister-domain mailbox
+Found on self-bath-remodel-outreach (68 live-Facebook-ad bath remodelers, on-site emails only). `rankEmails` keeps an
+off-domain address only when the second-level label matches after hyphen-stripping (FIX b). US remodelers routinely
+print a mailbox on a DIFFERENT label: parent company (`marketing@pro-tops.com` on kitchenbathdesignstudio.com), older
+brand (`office@pylesconstructionllc.com` on pylesconstructiongroup.com, `info@heartandhomeremodeling.com` on
+hearthomekitchenbathremodeling.com), sister trade (`emilio.chavez@perpetualsflooring.com`). 9 of 46 leads with an
+on-site email lost their only address (20%). Job-side fix used: keep any non-placeholder address scraped from the lead's
+own site as `email_type=site_sister_domain` + needs_review. Proposed engine fix (needs operator go + test): an
+address found on the lead's OWN site, whose domain is not in THIRD/free-mail, ranks as `own:'site_printed'` below exact
+own-domain instead of being dropped.

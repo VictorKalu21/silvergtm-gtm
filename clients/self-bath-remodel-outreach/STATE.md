@@ -41,3 +41,11 @@ No-website track (1,202) parked: cannot carry a pixel; revisit if Meta Ad Librar
 - Top counts are regional multi-market operators (Premier Home Pros ~1,500, Expo ~650, Improveit ~540, New Bath Today ~260,
   USA Showers ~170, Joyce ~140): likely have in-house call centres; weaker fit for a speed-to-lead offer than the 5–50 ad tier.
 - The cloud egress could not run this check (throttled); a residential IP ran all 409 in one pass. Use the local prompt next time.
+
+## Owner-finding on the 68 live Facebook advertisers (2026-11-30) → `fb-active-68-owners.csv`
+- Rung 2 (Haiku read of site text): 9 of 68 named (13%) — sites mostly name nobody or first names only.
+- Rung 3 (Haiku web search, BBB-first): +28 of 59 → **37 of 68 named (54%)**, 36 owner-level; entity checked per lead.
+- Emails, on-site only (operator: "email should be from the site"): 45 of 68 have one — 28 generic (info@/office@),
+  8 other company addresses, 9 sister-domain mailboxes printed on the site; **0 personal owner addresses on-site**.
+  23 have none. Name + email: 21 · name only: 16 · email only: 24 · neither: 7. 18 rows flagged needs_review.
+- Not verified (no credits spent). Next if wanted: verify the 45 (MillionVerifier → BounceBan), then the other 341.
