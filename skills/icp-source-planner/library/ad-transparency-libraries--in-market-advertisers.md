@@ -47,7 +47,9 @@ advertises. Firmographic sourcing gives you *who could buy*; the ad library conf
 - RPC via curl → 302 to google.com/sorry (captcha). Headless Chromium loads the UI; the URL takes the DOMAIN:
   `?region=US&domain=<domain>&preset-date=Last+30+days` → "<N> ads" across every advertiser account pointing at it.
   Domain match avoids same-name errors. preset-date changes the count (7 any-time → 5 last-30-days on one probe).
-- Datacentre egress gets the captcha after ~30 page loads; run from a residential IP (operator machine) for a full list.
+- Datacentre egress gets the captcha after ~30 page loads, and a residential IP got it too (2026-11-30).
+- **Use DataForSEO instead** (`google-ads-dataforseo.js`): `ads_search` with `target=<bare domain>`, $0.002/call, returns
+  advertiser name + first/last_shown per ad. 409 domains = $0.82; all-time recheck of the no-ads set = $0.43.
 
 ## Google Ads Transparency Center (older notes)
 - Web UI: `adstransparency.google.com` — search ads by advertiser + region + format. API access unclear; likely

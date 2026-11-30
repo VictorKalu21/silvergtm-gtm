@@ -64,3 +64,14 @@ No-website track (1,202) parked: cannot carry a pixel; revisit if Meta Ad Librar
   `google-ad-check-local-prompt.md` (same pattern as the Meta check).
 - Master file priority: 1 = FB+Google live (4 so far), 2 = FB only (64), 3 = Google only (11), 4 = rest (330).
   108 of 409 named, 302 with an on-site email, 81 with both.
+
+## Google ads via DataForSEO (2026-11-30) — replaces the captcha'd page check
+- Google's own Transparency page captcha'd the datacentre egress AND the operator's home connection. DataForSEO
+  `serp/google/ads_search/live/advanced` with `target=<domain>`: $0.002/call (list price, not the 3x SERP markup).
+  New `web-scrape-triage/scripts/google-ads-dataforseo.js` + test. Login saved as an environment network secret.
+- 409 × last-30-days = $0.818: **171 live** (shown ≤3 days ago), 23 shown earlier in the 30 days, 215 none.
+  215 × all-time = $0.43: 25 last ran 31–90 days ago, 40 ran 91–365 days ago, **150 never advertised on Google**.
+- Cross-check vs the 28 page-checked domains: 24 agree; 4 differ because Google's UI "Last 30 days" counted ads whose
+  last_shown was ~6–7 weeks old (DataForSEO filters on last_shown). `www.` in the target returns nothing: use the bare domain.
+- Master priority now: 1 FB+Google live 36 · 2 FB only 32 · 3 Google live only 135 · 4 Google in last 90d 38 · 5 rest 168.
+- Total DataForSEO spend this run: ~$1.27 (balance was $8.66).
