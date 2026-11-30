@@ -49,3 +49,18 @@ No-website track (1,202) parked: cannot carry a pixel; revisit if Meta Ad Librar
   8 other company addresses, 9 sister-domain mailboxes printed on the site; **0 personal owner addresses on-site**.
   23 have none. Name + email: 21 · name only: 16 · email only: 24 · neither: 7. 18 rows flagged needs_review.
 - Not verified (no credits spent). Next if wanted: verify the 45 (MillionVerifier → BounceBan), then the other 341.
+
+## 2026-11-30 (cont.) — verify, owners on the other 341, Google Ads check → `us-bath-remodelers-409-master.csv`
+- **Verify (68 list):** MillionVerifier's key is NOT injected by this container's proxy (`apikey_not_found` /
+  `No apikey specified` on every form); BounceBan is. Ran BounceBan-only (`owner/bounceban68.jsonl`): of 45 on-site
+  emails, 42 deliverable (17 of them on catch-all domains), 2 risky, 1 undeliverable. 46 BounceBan credits.
+- **Owners on 341:** site read 59 named (17%); web-search sweep named 12 more before the **200-WebSearch-per-turn
+  budget** (shared by all subagents in a turn) ran out — most of the 282 queued were never searched (written `[]`).
+  71 of 341 named so far. Next: rerun the sweep on the unnamed in tranches of ≤90 leads per turn (~2 searches each).
+  Some sweep evidence is the search tool's summary, not a verbatim snippet → flagged `name from web search`.
+- **Google Ads Transparency:** new `web-scrape-triage/scripts/google-ads-verify.js` (domain in URL, last-30-days
+  count; test passes). curl → google.com/sorry captcha 3/3; headless Chromium works for ~30 checks then captcha
+  (5 blocked in a row). 35 checked: 15 active. Full run handed to the operator's machine via
+  `google-ad-check-local-prompt.md` (same pattern as the Meta check).
+- Master file priority: 1 = FB+Google live (4 so far), 2 = FB only (64), 3 = Google only (11), 4 = rest (330).
+  108 of 409 named, 302 with an on-site email, 81 with both.

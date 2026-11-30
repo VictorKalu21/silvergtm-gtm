@@ -43,7 +43,13 @@ advertises. Firmographic sourcing gives you *who could buy*; the ad library conf
   without political-ad ID verification (historically the API skewed to political/issue/housing-employment-credit;
   EU DSA widened coverage). Confirm before relying on it. Meta ID/verification may gate the API.
 
-## Google Ads Transparency Center — TO-VERIFY
+## Google Ads Transparency Center — web UI method VALIDATED 2026-11-30 (`web-scrape-triage/scripts/google-ads-verify.js`)
+- RPC via curl → 302 to google.com/sorry (captcha). Headless Chromium loads the UI; the URL takes the DOMAIN:
+  `?region=US&domain=<domain>&preset-date=Last+30+days` → "<N> ads" across every advertiser account pointing at it.
+  Domain match avoids same-name errors. preset-date changes the count (7 any-time → 5 last-30-days on one probe).
+- Datacentre egress gets the captcha after ~30 page loads; run from a residential IP (operator machine) for a full list.
+
+## Google Ads Transparency Center (older notes)
 - Web UI: `adstransparency.google.com` — search ads by advertiser + region + format. API access unclear; likely
   UI/scrape only. To-verify: query grammar, whether advertiser→ad list is enumerable.
 
