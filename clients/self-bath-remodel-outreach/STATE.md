@@ -21,7 +21,7 @@ Funnel so far:
 | ad-pixel check (Meta Pixel or Google Ads tag) — 2,995 loaded, 176 failed | 871 (Meta 422 · Google Ads 754) |
 | site-text classify → bath_remodeler | 525 (trade/supplier 141 · no_bath 86 · unclear 41 · refinish 37 · not_icp 22 · national 15 · commercial 4) |
 | **+ free-quote CTA = PASS ALL** (`leads_pass_all.csv`) | **409** (Houston 94 · Tampa 95 · Atlanta 93 · Phoenix 81 · Charlotte 46) |
-| Meta Ad Library live-ads label | BLOCKED — egress throttled (1 check > 10 min); run from a residential IP later |
+| Meta Ad Library live-ads label (run on operator's machine 2026-11-30 via `meta-ad-check-local-prompt.md`) | **68 active** · 165 no_active_ads · 174 no_advertiser_match · 2 error → `us-bath-remodelers-qualified-with-fb.csv` |
 
 Of the 409: Google Ads tag 344, Meta Pixel 203, financing 128, franchise dealers 8, +40 sibling Maps locations sharing a
 domain. 98 have no address on Maps (service-area) — metro assigned from lat/long.
@@ -34,3 +34,10 @@ No-website track (1,202) parked: cannot carry a pixel; revisit if Meta Ad Librar
   (silent). Every engine command here runs with `NODE_USE_ENV_PROXY=1` (IMPROVEMENTS.md).
 - Meta Ad Library: keyword search matches ad TEXT not advertiser; advertiser typeahead → `view_all_page_id` works;
   throttling renders as "No ads match" (detected in `meta-adlib-verify.js`).
+
+## Meta Ad Library results (2026-11-30, residential IP)
+- 68 of 409 have Facebook/Instagram ads live (Atlanta 16, Phoenix 16, Houston 15, Tampa 12, Charlotte 9); median 6 active ads.
+- 49 of the 68 also carry a Meta Pixel; 19 run Meta ads with no pixel the site check saw.
+- Top counts are regional multi-market operators (Premier Home Pros ~1,500, Expo ~650, Improveit ~540, New Bath Today ~260,
+  USA Showers ~170, Joyce ~140): likely have in-house call centres; weaker fit for a speed-to-lead offer than the 5–50 ad tier.
+- The cloud egress could not run this check (throttled); a residential IP ran all 409 in one pass. Use the local prompt next time.
