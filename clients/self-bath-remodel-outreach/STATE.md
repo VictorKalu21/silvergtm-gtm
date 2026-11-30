@@ -75,3 +75,12 @@ No-website track (1,202) parked: cannot carry a pixel; revisit if Meta Ad Librar
   last_shown was ~6–7 weeks old (DataForSEO filters on last_shown). `www.` in the target returns nothing: use the bare domain.
 - Master priority now: 1 FB+Google live 36 · 2 FB only 32 · 3 Google live only 135 · 4 Google in last 90d 38 · 5 rest 168.
 - Total DataForSEO spend this run: ~$1.27 (balance was $8.66).
+
+## Ad-runners list (2026-11-30) → `running-ads-fb-or-google.csv` (203 = FB live or Google live)
+- Platforms: Facebook + Google 36 · Facebook only 32 · Google only 135.
+- Owner sweep on the 102 unnamed ad-runners (6 agents × ≤33 searches, under the 200/turn budget): 56 named, most from
+  state business filings / BBB via search summaries (low confidence, flagged). The 31 unnamed from the 68 list were
+  already fully searched and were not re-run.
+- BounceBan on the 99 unverified ad-runner emails: 92 deliverable, 4 risky, 3+1 undeliverable (99 credits).
+- Result: 126 of 203 named · 133 sendable emails (all on-site, mostly info@/office@) · 79 with owner + sendable email ·
+  23 with neither (phone only).
